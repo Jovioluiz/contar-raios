@@ -1,0 +1,59 @@
+{
+  "video": "C:\\Users\\jovio\\Documents\\Contar Raios\\videos\\6877513-hd_1920_1080_30fps.mp4",
+  "duracao_s": 8.3,
+  "fps": 30.0,
+  "sequencias_com_canal": 1,
+  "canais_distintos": 1,
+  "claroes_sem_canal": 0,
+  "possiveis": 0,
+  "pulsos": 16,
+  "quadros_com_linha": 13,
+  "detalhe": [
+    {
+      "inicio_s": 0.856,
+      "fim_s": 2.629,
+      "pulsos": 16,
+      "intensidade": 138.0,
+      "quadro_inicial": 25,
+      "quadro_final": 78,
+      "classe": "raio_com_canal",
+      "canais": [
+        {
+          "x": 243,
+          "y": 680,
+          "largura": 1043,
+          "altura": 207,
+          "largura_media": 6.8,
+          "sinuosidade": 1.55,
+          "contraste": 65.5,
+          "quadros": [
+            34,
+            35,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            77
+          ]
+        }
+      ]
+    }
+  ]
+}

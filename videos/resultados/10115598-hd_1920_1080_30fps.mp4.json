@@ -1,0 +1,23 @@
+{
+  "video": "C:\\Users\\jovio\\Documents\\Contar Raios\\videos\\10115598-hd_1920_1080_30fps.mp4",
+  "duracao_s": 10.91,
+  "fps": 29.97002997002997,
+  "sequencias_com_canal": 0,
+  "canais_distintos": 0,
+  "claroes_sem_canal": 1,
+  "possiveis": 0,
+  "pulsos": 5,
+  "quadros_com_linha": 0,
+  "detalhe": [
+    {
+      "inicio_s": 3.512,
+      "fim_s": 4.155,
+      "pulsos": 5,
+      "intensidade": 74.0,
+      "quadro_inicial": 105,
+      "quadro_final": 124,
+      "classe": "clarao_sem_canal",
+      "canais": []
+    }
+  ]
+}

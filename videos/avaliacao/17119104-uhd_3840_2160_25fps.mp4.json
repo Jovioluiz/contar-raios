@@ -1,0 +1,33 @@
+{
+  "video": "C:\\Users\\jovio\\Documents\\Contar Raios\\videos\\17119104-uhd_3840_2160_25fps.mp4",
+  "duracao_s": 4.88,
+  "fps": 25.0,
+  "sequencias_com_canal": 0,
+  "canais_distintos": 0,
+  "claroes_sem_canal": 2,
+  "possiveis": 0,
+  "pulsos": 23,
+  "quadros_com_linha": 10,
+  "detalhe": [
+    {
+      "inicio_s": 1.304,
+      "fim_s": 3.309,
+      "pulsos": 13,
+      "intensidade": 44.0,
+      "quadro_inicial": 32,
+      "quadro_final": 82,
+      "classe": "clarao_sem_canal",
+      "canais": []
+    },
+    {
+      "inicio_s": 3.864,
+      "fim_s": 4.87,
+      "pulsos": 10,
+      "intensidade": 165.5,
+      "quadro_inicial": 96,
+      "quadro_final": 121,
+      "classe": "clarao_sem_canal",
+      "canais": []
+    }
+  ]
+}

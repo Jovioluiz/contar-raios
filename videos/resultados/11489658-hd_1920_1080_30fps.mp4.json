@@ -1,0 +1,73 @@
+{
+  "video": "C:\\Users\\jovio\\Documents\\Contar Raios\\videos\\11489658-hd_1920_1080_30fps.mp4",
+  "duracao_s": 20.05,
+  "fps": 29.97002997002997,
+  "sequencias_com_canal": 0,
+  "canais_distintos": 0,
+  "claroes_sem_canal": 3,
+  "possiveis": 3,
+  "pulsos": 8,
+  "quadros_com_linha": 1,
+  "detalhe": [
+    {
+      "inicio_s": 1.39,
+      "fim_s": 1.394,
+      "pulsos": 1,
+      "intensidade": 22.0,
+      "quadro_inicial": 41,
+      "quadro_final": 41,
+      "classe": "possivel",
+      "canais": []
+    },
+    {
+      "inicio_s": 12.231,
+      "fim_s": 12.234,
+      "pulsos": 1,
+      "intensidade": 24.0,
+      "quadro_inicial": 366,
+      "quadro_final": 366,
+      "classe": "possivel",
+      "canais": []
+    },
+    {
+      "inicio_s": 13.364,
+      "fim_s": 13.37,
+      "pulsos": 1,
+      "intensidade": 17.0,
+      "quadro_inicial": 400,
+      "quadro_final": 400,
+      "classe": "possivel",
+      "canais": []
+    },
+    {
+      "inicio_s": 15.501,
+      "fim_s": 15.511,
+      "pulsos": 1,
+      "intensidade": 40.0,
+      "quadro_inicial": 464,
+      "quadro_final": 464,
+      "classe": "clarao_sem_canal",
+      "canais": []
+    },
+    {
+      "inicio_s": 17.15,
+      "fim_s": 17.179,
+      "pulsos": 1,
+      "intensidade": 75.5,
+      "quadro_inicial": 514,
+      "quadro_final": 514,
+      "classe": "clarao_sem_canal",
+      "canais": []
+    },
+    {
+      "inicio_s": 17.834,
+      "fim_s": 18.446,
+      "pulsos": 3,
+      "intensidade": 28.0,
+      "quadro_inicial": 534,
+      "quadro_final": 552,
+      "classe": "clarao_sem_canal",
+      "canais": []
+    }
+  ]
+}

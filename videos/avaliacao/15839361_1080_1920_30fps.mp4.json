@@ -1,0 +1,104 @@
+{
+  "video": "C:\\Users\\jovio\\Documents\\Contar Raios\\videos\\15839361_1080_1920_30fps.mp4",
+  "duracao_s": 17.53,
+  "fps": 30.0,
+  "sequencias_com_canal": 1,
+  "canais_distintos": 1,
+  "claroes_sem_canal": 3,
+  "possiveis": 2,
+  "pulsos": 31,
+  "quadros_com_linha": 6,
+  "detalhe": [
+    {
+      "inicio_s": 1.202,
+      "fim_s": 2.243,
+      "pulsos": 8,
+      "intensidade": 42.0,
+      "quadro_inicial": 36,
+      "quadro_final": 67,
+      "classe": "clarao_sem_canal",
+      "canais": []
+    },
+    {
+      "inicio_s": 2.834,
+      "fim_s": 4.524,
+      "pulsos": 11,
+      "intensidade": 146.0,
+      "quadro_inicial": 85,
+      "quadro_final": 135,
+      "classe": "raio_com_canal",
+      "canais": [
+        {
+          "x": 133,
+          "y": 0,
+          "largura": 945,
+          "altura": 456,
+          "largura_media": 3.3,
+          "sinuosidade": 1.86,
+          "contraste": 72.2,
+          "quadros": [
+            93,
+            109,
+            110,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130
+          ]
+        }
+      ]
+    },
+    {
+      "inicio_s": 5.433,
+      "fim_s": 5.445,
+      "pulsos": 1,
+      "intensidade": 15.0,
+      "quadro_inicial": 163,
+      "quadro_final": 163,
+      "classe": "possivel",
+      "canais": []
+    },
+    {
+      "inicio_s": 7.133,
+      "fim_s": 7.837,
+      "pulsos": 6,
+      "intensidade": 60.0,
+      "quadro_inicial": 214,
+      "quadro_final": 235,
+      "classe": "clarao_sem_canal",
+      "canais": []
+    },
+    {
+      "inicio_s": 8.667,
+      "fim_s": 8.958,
+      "pulsos": 3,
+      "intensidade": 120.0,
+      "quadro_inicial": 260,
+      "quadro_final": 268,
+      "classe": "clarao_sem_canal",
+      "canais": []
+    },
+    {
+      "inicio_s": 10.77,
+      "fim_s": 10.823,
+      "pulsos": 2,
+      "intensidade": 30.0,
+      "quadro_inicial": 323,
+      "quadro_final": 324,
+      "classe": "possivel",
+      "canais": []
+    }
+  ]
+}

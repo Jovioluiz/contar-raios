@@ -1,0 +1,126 @@
+{
+  "video": "C:\\Users\\jovio\\Documents\\Contar Raios\\videos\\18548120-hd_1920_1080_60fps.mp4",
+  "duracao_s": 49.52,
+  "fps": 59.94005994005994,
+  "sequencias_com_canal": 2,
+  "canais_distintos": 2,
+  "claroes_sem_canal": 4,
+  "possiveis": 0,
+  "pulsos": 62,
+  "quadros_com_linha": 2,
+  "detalhe": [
+    {
+      "inicio_s": 2.085,
+      "fim_s": 2.744,
+      "pulsos": 12,
+      "intensidade": 240.0,
+      "quadro_inicial": 125,
+      "quadro_final": 164,
+      "classe": "clarao_sem_canal",
+      "canais": []
+    },
+    {
+      "inicio_s": 3.341,
+      "fim_s": 3.799,
+      "pulsos": 8,
+      "intensidade": 196.5,
+      "quadro_inicial": 200,
+      "quadro_final": 227,
+      "classe": "raio_com_canal",
+      "canais": [
+        {
+          "x": 957,
+          "y": 228,
+          "largura": 255,
+          "altura": 300,
+          "largura_media": 3.9,
+          "sinuosidade": 1.41,
+          "contraste": 81.1,
+          "quadros": [
+            190,
+            191,
+            192,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247
+          ]
+        }
+      ]
+    },
+    {
+      "inicio_s": 14.014,
+      "fim_s": 15.33,
+      "pulsos": 16,
+      "intensidade": 228.0,
+      "quadro_inicial": 840,
+      "quadro_final": 918,
+      "classe": "clarao_sem_canal",
+      "canais": []
+    },
+    {
+      "inicio_s": 23.941,
+      "fim_s": 25.064,
+      "pulsos": 17,
+      "intensidade": 240.0,
+      "quadro_inicial": 1435,
+      "quadro_final": 1502,
+      "classe": "raio_com_canal",
+      "canais": [
+        {
+          "x": 957,
+          "y": 243,
+          "largura": 182,
+          "altura": 285,
+          "largura_media": 3.7,
+          "sinuosidade": 1.24,
+          "contraste": 81.1,
+          "quadros": [
+            1490,
+            1504,
+            1505,
+            1506,
+            1507,
+            1508,
+            1509,
+            1510,
+            1511,
+            1512,
+            1513
+          ]
+        }
+      ]
+    },
+    {
+      "inicio_s": 37.507,
+      "fim_s": 37.574,
+      "pulsos": 3,
+      "intensidade": 213.0,
+      "quadro_inicial": 2248,
+      "quadro_final": 2252,
+      "classe": "clarao_sem_canal",
+      "canais": []
+    },
+    {
+      "inicio_s": 38.074,
+      "fim_s": 38.281,
+      "pulsos": 6,
+      "intensidade": 149.0,
+      "quadro_inicial": 2282,
+      "quadro_final": 2294,
+      "classe": "clarao_sem_canal",
+      "canais": []
+    }
+  ]
+}

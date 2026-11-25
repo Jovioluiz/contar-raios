@@ -1,0 +1,16 @@
+# Videos: grandes demais para o GitHub (ficam so neste computador)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.m4v
+*.webm
+
+# Gerados
+__pycache__/
+.ipynb_checkpoints/
+experimentos/cache_perfis/
+*.pkl
+
+# Configuracao local
+.claude/settings.local.json
